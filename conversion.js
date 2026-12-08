@@ -7,15 +7,15 @@ let stringscore=String (score)
 // null =>give null but type  string 
 // undefined => give undefined but of type string
 
-let istrue=675
+let istrue="sushmi"
 let boolval=Boolean(istrue)
-// console.log(boolval)
-// console.log(typeof boolval)
+console.log(boolval)
+console.log(typeof boolval)
 
 // 1 =>true ,0 => false
 // null =>false,undefine =>false
 // random string => true
-// random digit => true
+// random digit(-inf to inf) => true
 
 let strnum=false;
 let num=Number(strnum)
@@ -47,7 +47,7 @@ console.log(1+("2"+3))
 
 let a=9;
 let b=3
-console.log(a<<b)
+// console.log(a<<b)
 
 /* here << called left shift ,it elaborate like ex x<<y ( x *(2**y)  ,
   so 9*(2**3)=72 ,and <<= means evaluate and assign it 
@@ -56,7 +56,7 @@ console.log(a<<b)
 
 let x=-5;
 let y=2;
-console.log(x>>y)
+// console.log(x>>y)
 /*  
 it juat remove that no of digit from first written no and adds  0 from left in 
 +ve no and 1 in -ve no..
@@ -71,8 +71,8 @@ same for >>== it evaluate and assign it
 
 
 //next comparision of strings
-console.log("2">1);   // true 2>1
-console.log("02">1);  // true 2>1
+// console.log("2">1);   // true 2>1
+// console.log("02">1);  // true 2>1
 
 /* here by default it convert the string  no into number but 
 not all time give pridectable output */
@@ -85,7 +85,7 @@ console.log(null >= 0);
 // 2. here it not treat null as 0,same for ("===" not only check for value  it also check it data type)
 //3. again ,due to relational opeerator it treat null as 0 
 
-console.log(undefined > 0);
-console.log(undefined == 0);
-console.log(undefined >= 0);
+// console.log(undefined > 0);
+// console.log(undefined == 0);
+// console.log(undefined >= 0);
 //  for alll it give false 
